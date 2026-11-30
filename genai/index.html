@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Debashis Sarker — Generative AI Engineer &amp; ComfyUI Pipeline Architect</title>
+  <meta name="description"
+    content="Portfolio of Debashis Sarker — Generative AI Engineer specializing in ComfyUI custom nodes, FLUX/SDXL diffusion pipelines, Virtual Try-On (VTON), LoRA fine-tuning, n8n automation, and AI commercial video &amp; app development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@1,600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Sticky Minimal Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a href="#hero" class="brand" aria-label="Debashis Sarker Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">DEBASHIS SARKER</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link active">Overview</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#workflows" class="nav-link">Workflows</a>
+        <a href="#videos" class="nav-link">AI Videos</a>
+        <a href="#apps" class="nav-link">AI Apps</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a href="assets/docs/Debashis-Sarker-CV-Generative-AI-Engineer.pdf" download="Debashis-Sarker-CV-Generative-AI-Engineer.pdf"
+          class="btn btn-lime btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Resume</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu"
+          aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         SECTION 1: HERO BANNER
+         ===================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-stage">
+        <!-- Top Eyebrow Row -->
+        <div class="hero-eyebrow">
+          <span>Generative AI Engineer</span>
+          <span class="eyebrow-amp">&amp;</span>
+          <span>AI Workflow Architect</span>
+        </div>
+
+        <!-- Monumental Backdrop Typography -->
+        <div class="hero-backdrop-word" aria-hidden="true">PORTFOLIO</div>
+
+        <!-- Center Cutout Portrait + Floating Experience Pill -->
+        <div class="hero-portrait-wrap">
+          <img src="../assets/img/profile/ProfilePhoto-Transparent.png" alt="Debashis Sarker — Generative AI Engineer"
+            class="hero-portrait" width="683" height="1024" />
+          <div class="exp-pill">
+            <div class="exp-pill-left">
+              <strong>10+</strong>
+              <span>Years Tech</span>
+            </div>
+            <div class="exp-pill-divider" aria-hidden="true"></div>
+            <div class="exp-pill-right">
+              <strong>GenAI</strong>
+              <span>Production</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Left: Name Headline + Career Summary Card + CTAs -->
+        <div class="hero-left-col">
+          <div class="hero-name-lockup">
+            <p class="hero-greeting">Hi, I am</p>
+            <h1 class="hero-name">Debashis Sarker</h1>
+          </div>
+
+          <div class="summary-card">
+            <div class="summary-card-header">
+              <span class="summary-title">Professional Summary</span>
+            </div>
+            <div class="summary-card-body">
+              <p>
+                Generative AI Engineer and Creative Technologist specializing in production-grade
+                <strong>FLUX &amp; SDXL diffusion pipelines</strong>, custom <strong>ComfyUI nodes &amp;
+                  workflows</strong>,
+                <strong>LoRA/DreamBooth fine-tuning</strong>, <strong>Virtual Try-On (VTON)</strong>, and
+                <strong>n8n automation</strong>. I bridge open-source models and PyTorch tooling with commercial
+                fashion, product photography, AI video, and full-stack applications.
+              </p>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="assets/docs/Debashis-Sarker-CV-Generative-AI-Engineer.pdf" download="Debashis-Sarker-CV-Generative-AI-Engineer.pdf"
+              class="btn btn-lime">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#workflows" class="btn btn-ghost">Explore Workflows</a>
+            <div class="hero-socials">
+              <a href="https://github.com/debskr" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/debashis-sarker-a09012102/" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.64c0-1.34-.03-3.07-1.87-3.07-1.88 0-2.17 1.47-2.17 2.98V21h-4V9z" />
+                </svg>
+              </a>
+              <a href="mailto:eye.debashis@gmail.com" aria-label="Email Debashis Sarker">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-10 7L2 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Right: Core Specialties Stack -->
+        <ul class="hero-specialties" aria-label="Core Generative AI Specialties">
+          <li>
+            <span class="spec-diamond" aria-hidden="true"></span>
+            <span class="spec-label">ComfyUI &amp; Custom Nodes</span>
+            <span class="spec-bar" aria-hidden="true"></span>
+          </li>
+          <li>
+            <span class="spec-diamond" aria-hidden="true"></span>
+            <span class="spec-label">FLUX / SDXL &amp; LoRA Training</span>
+            <span class="spec-bar" aria-hidden="true"></span>
+          </li>
+          <li>
+            <span class="spec-diamond" aria-hidden="true"></span>
+            <span class="spec-label">Virtual Try-On (VTON)</span>
+            <span class="spec-bar" aria-hidden="true"></span>
+          </li>
+          <li>
+            <span class="spec-diamond" aria-hidden="true"></span>
+            <span class="spec-label">AI Product &amp; Fashion Video</span>
+            <span class="spec-bar" aria-hidden="true"></span>
+          </li>
+          <li>
+            <span class="spec-diamond" aria-hidden="true"></span>
+            <span class="spec-label">n8n &amp; Cloud GPU Pipelines</span>
+            <span class="spec-bar" aria-hidden="true"></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: KEY EXPERIENCE & CAPABILITIES BENTO GRID
+         ===================================================== -->
+    <section class="section" id="expertise">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 / Technical Matrix</span>
+          <h2 class="section-title">Hands-On Generative AI Experience</h2>
+          <p class="section-sub">
+            Core capabilities built across open-source diffusion research, custom node engineering,
+            dataset training, automated masking, and commercial production pipelines.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Diffusion & Open Models (Span 7) -->
+          <article class="bento-card span-7 featured">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
+              </span>
+              <span class="bento-index">CORE ARCHITECTURE</span>
+            </div>
+            <h3>Stable Diffusion, FLUX &amp; Hugging Face Ecosystem</h3>
+            <p>
+              Hands-on progression from <strong>SD 1.5 (Automatic1111)</strong> and <strong>SDXL</strong> to
+              <strong>FLUX.1 Dev</strong>, <strong>FLUX Fill</strong>, <strong>FLUX Redux</strong>,
+              <strong>FLUX.2 Klein 4B</strong>, <strong>Z-Image</strong>, and <strong>Qwen-Image 2.1</strong>.
+              Extensive work running <strong>open-source diffusion models</strong> and local LLMs offline via
+              <strong>ComfyUI</strong>, <strong>LM Studio</strong>, and <strong>Ollama</strong>, alongside custom
+              <strong>Hugging Face Spaces</strong> and <strong>Hugging Face Inference API</strong> integrations.
+            </p>
+            <div class="chip-row">
+              <span class="chip">FLUX.1 Dev / Fill / Redux</span>
+              <span class="chip">FLUX.2 Klein 4B</span>
+              <span class="chip">SDXL &amp; SD 1.5</span>
+              <span class="chip">Qwen-Image 2.1</span>
+              <span class="chip">Z-Image</span>
+              <span class="chip">Hugging Face</span>
+            </div>
+          </article>
+
+          <!-- Card 2: VTON & Fashion AI (Span 5) -->
+          <article class="bento-card span-5">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path
+                    d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+                </svg>
+              </span>
+              <span class="bento-index">E-COMMERCE VTON</span>
+            </div>
+            <h3>Virtual Try-On &amp; AI Fashion Production</h3>
+            <p>
+              Engineered custom <strong>ComfyUI VTON pipelines</strong> and an <strong>e-commerce try-on
+                extension</strong>
+              allowing shoppers to upload photos and preview garments across body sizes while retaining
+              <strong>intricate prints and seams</strong>—backed by <strong>headless GPU APIs</strong> and
+              <strong>AI fashion video synthesis</strong> (<strong>Wan</strong>, <strong>Gemini Omni</strong>,
+              <strong>MiniMax H3</strong>).
+            </p>
+            <div class="chip-row">
+              <span class="chip">Dual-Ref VTON</span>
+              <span class="chip">Browser Extension</span>
+              <span class="chip">Wan / Gemini Omni</span>
+              <span class="chip">MiniMax H3</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Custom ComfyUI Nodes & Python/PyTorch (Span 5) -->
+          <article class="bento-card span-5">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <span class="bento-index">PYTHON &amp; PYTORCH</span>
+            </div>
+            <h3>Custom ComfyUI Nodes &amp; PyTorch Tooling</h3>
+            <p>
+              Built standalone <strong>Python/PyTorch</strong> applications (<strong>Face Detection</strong>,
+              <strong>FaceFusion</strong>, <strong>FluxGen</strong>) in isolated virtual environments, plus a
+              <strong>custom ComfyUI node pack</strong> wrapping <strong>Cloudflare Workers AI</strong>
+              (<strong>FLUX.2 Klein</strong>, <strong>FLUX Schnell</strong>), <strong>ModelScope</strong>
+              (<strong>Z-Image</strong>, <strong>Qwen-Image 2.1</strong>), and <strong>Gemini Vision</strong>
+              with real-time daily quota tracking.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Python 3.11+</span>
+              <span class="chip">PyTorch</span>
+              <span class="chip">ComfyUI Custom Nodes</span>
+              <span class="chip">InsightFace / GFPGAN</span>
+            </div>
+          </article>
+
+          <!-- Card 4: ControlNet, IP-Adapter & Commercial Product Photography (Span 7) -->
+          <article class="bento-card span-7">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <circle cx="12" cy="12" r="3" />
+                  <path
+                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                </svg>
+              </span>
+              <span class="bento-index">CONSISTENCY &amp; RELIGHTING</span>
+            </div>
+            <h3>ControlNet, IP-Adapter &amp; AI Product Photography</h3>
+            <p>
+              Controlled pose, depth, and structural geometry with <strong>SD 1.5 / SDXL ControlNet</strong> &amp;
+              <strong>ControlNet Union</strong> (<strong>OpenPose</strong>, <strong>Depth</strong>,
+              <strong>Canny</strong>)
+              paired with <strong>Full &amp; Face IP-Adapters</strong> for subject consistency. Built production
+              <strong>ComfyUI commercial product photography</strong> pipelines with <strong>IC-Light
+                relighting</strong>
+              and <strong>high-pass detail preservation</strong> for solid-background catalog shots.
+            </p>
+            <div class="chip-row">
+              <span class="chip">ControlNet Union</span>
+              <span class="chip">OpenPose / Depth / Canny</span>
+              <span class="chip">Full &amp; Face IP-Adapter</span>
+              <span class="chip">IC-Light</span>
+              <span class="chip">High-Pass Compositing</span>
+            </div>
+          </article>
+
+          <!-- Card 5: Model Training & Fine-Tuning (Span 4) -->
+          <article class="bento-card span-4">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M12 20V10" />
+                  <path d="M18 20V4" />
+                  <path d="M6 20v-4" />
+                </svg>
+              </span>
+              <span class="bento-index">FINE-TUNING</span>
+            </div>
+            <h3>DreamBooth &amp; FluxGym LoRA</h3>
+            <p>
+              Trained custom <strong>Stable Diffusion checkpoints</strong> with <strong>DreamBooth</strong> and custom
+              <strong>FLUX LoRAs</strong> using <strong>FluxGym</strong>—covering <strong>dataset curation</strong>,
+              automated image captioning/tagging with <strong>Florence-2</strong> models, and output evaluation.
+            </p>
+            <div class="chip-row">
+              <span class="chip">DreamBooth</span>
+              <span class="chip">FluxGym LoRA</span>
+              <span class="chip">Florence-2 Tagging</span>
+            </div>
+          </article>
+
+          <!-- Card 6: Masking & Parts Detection (Span 4) -->
+          <article class="bento-card span-4">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+                  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+                  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+                  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+                  <rect x="7" y="7" width="10" height="10" rx="1" />
+                </svg>
+              </span>
+              <span class="bento-index">SEGMENTATION</span>
+            </div>
+            <h3>Masking &amp; Parts Detection</h3>
+            <p>
+              Automated garment, body-part, and product isolation using <strong>InSPyReNet</strong>,
+              <strong>RMBG-1.4 clothing segmentation</strong>, <strong>Grounding DINO</strong> auto-detection,
+              <strong>Segment Anything (SAM)</strong>, and <strong>LaMa object removal</strong> for clean compositing.
+            </p>
+            <div class="chip-row">
+              <span class="chip">InSPyReNet</span>
+              <span class="chip">RMBG-1.4</span>
+              <span class="chip">Grounding DINO</span>
+              <span class="chip">SAM / LaMa</span>
+            </div>
+          </article>
+
+          <!-- Card 7: Cloud GPU & API Infrastructure (Span 4) -->
+          <article class="bento-card span-4">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <line x1="9" y1="1" x2="9" y2="4" />
+                  <line x1="15" y1="1" x2="15" y2="4" />
+                  <line x1="9" y1="20" x2="9" y2="23" />
+                  <line x1="15" y1="20" x2="15" y2="23" />
+                </svg>
+              </span>
+              <span class="bento-index">GPU &amp; CLOUD</span>
+            </div>
+            <h3>Vertex AI, Kaggle GPU &amp; Quantization</h3>
+            <p>
+              Provisioned <strong>Google Cloud Vertex AI</strong> LLM integrations and deployed
+              <strong>headless ComfyUI instances</strong> on <strong>Kaggle Dual T4 GPUs</strong> for product &amp;
+              VTON runs, plus <strong>GGUF Q4 quantization</strong> for low-VRAM local inference.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Google Vertex AI</span>
+              <span class="chip">Kaggle Dual T4</span>
+              <span class="chip">GGUF Q4</span>
+            </div>
+          </article>
+
+          <!-- Card 8: n8n & Workflow Automation (Span 12 Full Strip) -->
+          <article class="bento-card span-12 strip">
+            <div class="strip-content">
+              <div class="bento-top">
+                <span class="bento-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <circle cx="5" cy="12" r="3" />
+                    <circle cx="19" cy="6" r="3" />
+                    <circle cx="19" cy="18" r="3" />
+                    <line x1="7.7" y1="10.7" x2="16.3" y2="7.3" />
+                    <line x1="7.7" y1="13.3" x2="16.3" y2="16.7" />
+                  </svg>
+                </span>
+                <span class="bento-index">WORKFLOW AUTOMATION &amp; CREATIVE OPS</span>
+              </div>
+              <h3>n8n Automated Content Pipelines &amp; Prompt Engineering Tooling</h3>
+              <p>
+                Built end-to-end <strong>n8n automation pipelines</strong> chaining <strong>Form triggers</strong>,
+                live <strong>Brave web search</strong>, <strong>Google Gemini copywriting &amp; prompt-engineering
+                  agents</strong>,
+                <strong>Together AI image generation APIs</strong>, and automated <strong>Gmail delivery</strong>—paired
+                with custom reusable <strong>Prompt Gallery</strong> tooling for rapid commercial iteration.
+              </p>
+            </div>
+            <div class="chip-row strip-chips">
+              <span class="chip">n8n Orchestration</span>
+              <span class="chip">Gemini Agents</span>
+              <span class="chip">Brave Web Search</span>
+              <span class="chip">Together AI API</span>
+              <span class="chip">Prompt Gallery</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: COMFYUI & N8N WORKFLOWS (2-COLUMN + HOVER FULLSCREEN)
+         ===================================================== -->
+    <section class="section section-alt" id="workflows">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">02 / Node Graphs &amp; Automation</span>
+          <h2 class="section-title">ComfyUI &amp; n8n Workflow Engineering</h2>
+          <p class="section-sub">
+            Production node graphs and automation pipelines. <strong>Click any workflow screenshot</strong>
+            to inspect it full-screen with instant zoom and touch/drag panning across individual node parameters.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter workflows by category">
+          <button class="filter-btn active" data-filter="all" type="button">All Workflows (10)</button>
+          <button class="filter-btn" data-filter="custom-node" type="button">Custom Nodes</button>
+          <button class="filter-btn" data-filter="n8n" type="button">n8n Automation</button>
+          <button class="filter-btn" data-filter="vton" type="button">Virtual Try-On</button>
+          <button class="filter-btn" data-filter="product" type="button">Product &amp; Furniture</button>
+          <button class="filter-btn" data-filter="fashion" type="button">Fashion &amp; ControlNet</button>
+        </div>
+
+        <div class="workflow-list" id="workflowList">
+          <!-- Workflow 1: ComfyUI-Fluxgen Custom Node Pack (2-image toggle) -->
+          <article class="wf-row" data-category="custom-node">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect ComfyUI-Fluxgen Custom Node Pack workflow full screen"
+                data-wf-src="assets/img/workflows/fluxgen-custom-node-sample.jpg"
+                data-wf-title="ComfyUI-Fluxgen Custom Node Suite — 3-Image Multi-Reference Composite"
+                data-wf-caption="ModelScope Qwen-Image-2.1-Turbo custom node compositing model + garment + sofa room in a single pass with live quota_info output.">
+                <span class="wf-badge">CUSTOM NODE · PYTHON</span>
+                <img src="assets/img/workflows/fluxgen-custom-node-sample.jpg"
+                  alt="ComfyUI-Fluxgen Custom Node 3-image compositing graph" loading="lazy" />
+              </div>
+              <div class="wf-subtabs" aria-label="Switch FluxGen Custom Node screenshot">
+                <button type="button" class="wf-subtab active"
+                  data-src="assets/img/workflows/fluxgen-custom-node-sample.jpg"
+                  data-title="ComfyUI-Fluxgen Custom Node Suite — 3-Image Multi-Reference Composite"
+                  data-caption="ModelScope Qwen-Image-2.1-Turbo custom node compositing model + garment + sofa room in a single pass with live quota_info output.">
+                  Live 3-Image Composite Graph
+                </button>
+                <button type="button" class="wf-subtab" data-src="assets/img/workflows/fluxgen-custom-node.jpg"
+                  data-title="ComfyUI-Fluxgen Custom Node Suite — 5-Node Registry"
+                  data-caption="Full ComfyUI node palette registering Gemini Prompt &amp; Vision, Qwen-Image-2.1-Turbo, Z-Image-Turbo, Cloudflare FLUX.2 Klein 4B, and FLUX.1 Schnell.">
+                  5-Node Palette Registry
+                </button>
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Custom ComfyUI Extension · Cloud API Bridge</span>
+              <h3>ComfyUI-Fluxgen Custom Node Suite</h3>
+              <p>
+                A custom-engineered Python ComfyUI node pack bridging local ComfyUI graphs with serverless cloud
+                diffusion and vision backends. Registers five standardized nodes—<strong>Gemini AI Prompt &amp;
+                  Vision</strong>,
+                <strong>Cloudflare FLUX.1 Schnell</strong>, <strong>Cloudflare FLUX.2 Klein 4B</strong> (5 image slots),
+                <strong>ModelScope Z-Image-Turbo</strong>, and <strong>ModelScope Qwen-Image-2.1-Turbo</strong> (10
+                multi-image
+                reference slots)—each featuring automatic text-to-image fallback and a live <code>quota_info</code>
+                telemetry
+                socket. The sample graph composites a model, a dress, and a sofa interior in a single execution.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Python Custom Nodes</span>
+                <span class="chip">Cloudflare Workers AI</span>
+                <span class="chip">ModelScope Qwen-Image 2.1</span>
+                <span class="chip">FLUX.2 Klein 4B</span>
+                <span class="chip">Live Quota Telemetry</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 2: n8n Social Media Content Automation -->
+          <article class="wf-row" data-category="n8n">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect n8n Social Media Content Automation workflow full screen"
+                data-wf-src="assets/img/workflows/n8n-social-media-automation.jpg"
+                data-wf-title="n8n Automated Social Media Content &amp; Visual Pipeline"
+                data-wf-caption="Form Trigger → Gemini + Brave Web Search Copywriting Agent → Gemini Image Prompt Agent → Together AI Image Generation → Gmail Dispatch.">
+                <span class="wf-badge">N8N AUTOMATION</span>
+                <img src="assets/img/workflows/n8n-social-media-automation.jpg"
+                  alt="n8n Social Media Content Automation workflow graph" loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">n8n Agentic Pipeline · End-to-End Publishing</span>
+              <h3>n8n Automated Social Media Content &amp; Image Pipeline</h3>
+              <p>
+                A four-stage automated creative operations pipeline built in n8n. Triggered via web form submission,
+                the first <strong>Post Copywriting Agent</strong> combines the <strong>Google Gemini Chat Model</strong>
+                with live <strong>Brave Web Search</strong> to research trending facts and draft post-ready copy.
+                A second <strong>Image Prompt Agent</strong> translates that narrative into an engineered visual prompt,
+                dispatches an HTTP POST request to the <strong>Together AI</strong> image generation API, and
+                automatically
+                delivers the finished copy and generated visual directly via <strong>Gmail</strong>.
+              </p>
+              <div class="chip-row">
+                <span class="chip">n8n</span>
+                <span class="chip">Google Gemini Agent</span>
+                <span class="chip">Brave Web Search</span>
+                <span class="chip">Together AI Image API</span>
+                <span class="chip">Gmail Delivery</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 3: SDXL Product Photography Advanced BG Generation (Kaggle) -->
+          <article class="wf-row" data-category="product">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect SDXL Advanced Product Background Generation workflow full screen"
+                data-wf-src="assets/img/workflows/sdxl-product-bg-generation-kaggle.webp"
+                data-wf-title="SDXL 6-Stage Commercial Product Background Generation &amp; IC-Light Relighting (Kaggle)"
+                data-wf-caption="Full 6-group modular pipeline: Prompt Generation → RMBG-1.4 Masking → Spatial Placement → JuggernautXL + IPAdapter + Canny → IC-Light Relight → High-Pass Detail Composition.">
+                <span class="wf-badge">COMFYUI · KAGGLE T4 · 6 STAGES</span>
+                <img src="assets/img/workflows/sdxl-product-bg-generation-kaggle.webp"
+                  alt="SDXL 6-stage commercial product background generation and IC-Light relighting ComfyUI workflow"
+                  loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Commercial E-Commerce Photography · SDXL + IC-Light</span>
+              <h3>SDXL Product Background Generation &amp; IC-Light Relighting</h3>
+              <p>
+                A modular 6-stage commercial product photography pipeline deployed on Kaggle GPU with fast group-bypass
+                controls. Isolates studio products via <strong>RMBG-1.4</strong>, positions them onto reference scenes
+                using <code>LayerUtility</code> spatial transforms, generates harmonized environments via
+                <strong>JuggernautXL + IP-Adapter Plus + Canny ControlNet + Differential Diffusion</strong>,
+                re-illuminates
+                the subject with <strong>IC-Light</strong> to match ambient lighting, and applies <strong>High-Pass
+                  frequency
+                  separation compositing</strong> so brand label typography remains 100% razor-sharp.
+              </p>
+              <div class="chip-row">
+                <span class="chip">JuggernautXL</span>
+                <span class="chip">IC-Light Relighting</span>
+                <span class="chip">IP-Adapter Plus</span>
+                <span class="chip">Canny ControlNet</span>
+                <span class="chip">High-Pass Compositing</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 4: SDXL Product Photography Advanced BG Replace (Kaggle) -->
+          <article class="wf-row" data-category="product">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect SDXL Product Background Replacement workflow full screen"
+                data-wf-src="assets/img/workflows/sdxl-product-bg-replace-kaggle.webp"
+                data-wf-title="SDXL Precision Furniture &amp; Product Background Replacement (Kaggle)"
+                data-wf-caption="RMBG-1.4 + LaMa Object Removal (erasing old furniture from target room) → Spatial Placement → IC-Light Relighting + Color Match → IPAdapter Repaint → 4x-UltraSharp.">
+                <span class="wf-badge">COMFYUI · KAGGLE T4 · 5 STAGES</span>
+                <img src="assets/img/workflows/sdxl-product-bg-replace-kaggle.webp"
+                  alt="SDXL furniture and product background replacement workflow with LaMa and IC-Light"
+                  loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Interior Staging &amp; Object Replacement · LaMa + IC-Light</span>
+              <h3>SDXL Furniture &amp; Product Background Replacement</h3>
+              <p>
+                Engineered for placing real catalog furniture directly into existing client interior photographs.
+                Automatically removes the original room's sofa via <strong>LaMa Object Removal</strong>, composites the
+                isolated catalog piece (<strong>RMBG-1.4</strong>) at exact scale and floor perspective, harmonizes
+                room lighting and shadows through <strong>IC-Light + Canny ControlNet + Color Match</strong>, refines
+                surrounding background coherence with <strong>JuggernautXL &amp; IP-Adapter</strong>, and finishes with
+                <strong>4x-UltraSharp</strong> upscaling.
+              </p>
+              <div class="chip-row">
+                <span class="chip">LaMa Object Removal</span>
+                <span class="chip">IC-Light</span>
+                <span class="chip">Color Match</span>
+                <span class="chip">JuggernautXL</span>
+                <span class="chip">4x-UltraSharp</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 5: FLUX.2 Klein Virtual Try-On -->
+          <article class="wf-row" data-category="vton">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect FLUX.2 Klein 4B Virtual Try-On workflow full screen"
+                data-wf-src="assets/img/workflows/flux-klein-virtual-tryon.jpg"
+                data-wf-title="FLUX.2 Klein 4B Mask-Free Dual-Reference Virtual Try-On"
+                data-wf-caption="Instruction-tuned flux-2-klein-4b-Q4_0.gguf + Qwen3-4B encoder + dual Reference Conditioning executing in 4 steps with zero manual masking.">
+                <span class="wf-badge">COMFYUI · FLUX.2 KLEIN · 4 STEPS</span>
+                <img src="assets/img/workflows/flux-klein-virtual-tryon.jpg"
+                  alt="FLUX.2 Klein 4B Virtual Try-On ComfyUI workflow" loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Next-Gen Virtual Try-On · Instruction-Tuned DiT</span>
+              <h3>FLUX.2 Klein 4B Mask-Free Virtual Try-On</h3>
+              <p>
+                A streamlined, production-fast VTON architecture powering the FitnTry platform. Uses the quantized
+                <strong>FLUX.2 Klein 4B (Q4_0 GGUF)</strong> model paired with a <strong>Qwen3-4B</strong> text encoder
+                and dual <code>Reference Conditioning</code> branches (model portrait + flat garment photo). Resolves
+                complex South Asian silhouettes, necklines, and sleeve trims in just <strong>4 Euler steps</strong> via
+                <code>Flux2Scheduler</code> without requiring brittle manual clothing masks.
+              </p>
+              <div class="chip-row">
+                <span class="chip">FLUX.2 Klein 4B GGUF</span>
+                <span class="chip">Qwen3-4B Encoder</span>
+                <span class="chip">Dual Reference Conditioning</span>
+                <span class="chip">4-Step Inference</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 6: FLUX.1 Fill Reference Virtual Try-On -->
+          <article class="wf-row" data-category="vton">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect FLUX.1 Fill Reference Virtual Try-On workflow full screen"
+                data-wf-src="assets/img/workflows/flux-fill-reference-tryon.jpg"
+                data-wf-title="FLUX.1 Fill + Redux Dual-Branch Reference Virtual Try-On"
+                data-wf-caption="Dual-pass RMBG clothing segmentation + InSPyReNet garment isolation concatenated side-by-side into flux1-fill-dev-Q4_0 + FLUX.1 Redux + Turbo-Alpha LoRA.">
+                <span class="wf-badge">COMFYUI · FLUX FILL + REDUX</span>
+                <img src="assets/img/workflows/flux-fill-reference-tryon.jpg"
+                  alt="FLUX.1 Fill and Redux dual-branch reference Virtual Try-On ComfyUI workflow" loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Precision Garment Inpainting · Dual-Branch VTON</span>
+              <h3>FLUX.1 Fill + Redux Reference Virtual Try-On</h3>
+              <p>
+                A high-precision inpainting VTON pipeline engineered for complex full-length garments. The upper branch
+                runs dual-pass <strong>RMBG Clothing Segmentation</strong> (merging upper-clothes, dress, and pants
+                masks
+                with morphological mask cleanup), while the lower branch isolates the product garment via
+                <strong>InSPyReNet</strong>. Both images are concatenated side-by-side so <strong>FLUX.1 Fill
+                  (Q4_0)</strong>,
+                <strong>FLUX.1 Redux (SigLIP Vision)</strong>, and <strong>Differential Diffusion</strong> transfer
+                exact
+                pattern details while preserving face, hands, and studio backdrop.
+              </p>
+              <div class="chip-row">
+                <span class="chip">FLUX.1 Fill GGUF</span>
+                <span class="chip">FLUX.1 Redux</span>
+                <span class="chip">RMBG Clothing Seg</span>
+                <span class="chip">InSPyReNet</span>
+                <span class="chip">FLUX.1 Turbo-Alpha</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 7: FLUX.1 Fill Reference Furniture -->
+          <article class="wf-row" data-category="product">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect FLUX.1 Fill Reference Furniture workflow full screen"
+                data-wf-src="assets/img/workflows/flux-fill-reference-furniture.jpg"
+                data-wf-title="FLUX.1 Fill + Florence-2 Reference-Guided Furniture Staging"
+                data-wf-caption="Florence-2 auto-captions the target interior while FLUX.1 Redux + FLUX.1 Fill stage the RMBG-1.4 isolated sectional sofa with coherent lighting.">
+                <span class="wf-badge">COMFYUI · FLORENCE-2 + FLUX FILL</span>
+                <img src="assets/img/workflows/flux-fill-reference-furniture.jpg"
+                  alt="FLUX.1 Fill and Florence-2 reference-guided furniture staging workflow" loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Auto-Captioned Interior Staging · Zero Manual Prompting</span>
+              <h3>FLUX.1 Fill + Florence-2 Reference Furniture Placement</h3>
+              <p>
+                Automates commercial furniture staging from just two inputs: a white-background catalog sofa and a
+                reference interior photo. <strong>Florence-2-base-PromptGen-v2.0</strong> analyzes the target room to
+                generate a rich architectural prompt automatically, while <strong>FLUX.1 Redux (SigLIP Vision)</strong>
+                transfers style and lighting cues. <strong>FLUX.1 Fill (Q4_0)</strong> with an inverted
+                <strong>RMBG-1.4</strong>
+                mask synthesizes the full room around the untouched sofa geometry and upholstery pattern.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Florence-2 PromptGen</span>
+                <span class="chip">FLUX.1 Fill Q4_0</span>
+                <span class="chip">FLUX.1 Redux</span>
+                <span class="chip">RMBG-1.4</span>
+                <span class="chip">Differential Diffusion</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 8: FLUX.1 Fill Product Inpainting -->
+          <article class="wf-row" data-category="product">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect FLUX.1 Fill Product Inpainting workflow full screen"
+                data-wf-src="assets/img/workflows/flux-fill-product-inpainting.jpg"
+                data-wf-title="FLUX.1 Fill Low-VRAM Product Inpainting Pipeline"
+                data-wf-caption="8-step quantized FLUX.1 Fill + T5-XXL Q4_K_S + Turbo-Alpha LoRA + RMBG-1.4 mask generating photorealistic Japandi/Mid-Century interior environments.">
+                <span class="wf-badge">COMFYUI · LOW-VRAM GGUF · 8 STEPS</span>
+                <img src="assets/img/workflows/flux-fill-product-inpainting.jpg"
+                  alt="FLUX.1 Fill low-VRAM furniture product inpainting ComfyUI workflow" loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Prompt-Driven Staging · Memory-Optimized Inference</span>
+              <h3>FLUX.1 Fill Low-VRAM Commercial Product Inpainting</h3>
+              <p>
+                A lightweight, reproducible product environment generator engineered to run reliably on constrained
+                hardware using <strong>GGUF Q4_0</strong> weights and <strong>T5-XXL Q4_K_S</strong> text encoding.
+                Combines <strong>RMBG-1.4</strong> mask inversion, <strong>InpaintModelConditioning</strong>,
+                <strong>Differential Diffusion</strong>, and <strong>FLUX.1-Turbo-Alpha LoRA</strong>
+                (<code>FluxGuidance 30.0</code>,
+                8 Euler steps) to turn studio armchair cutouts into photorealistic, sunlit living-room hero shots.
+              </p>
+              <div class="chip-row">
+                <span class="chip">FLUX.1 Fill Q4_0</span>
+                <span class="chip">T5-XXL Q4_K_S</span>
+                <span class="chip">Turbo-Alpha (8 Steps)</span>
+                <span class="chip">InpaintModelConditioning</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 9: FLUX.1 Redux Style Transfer -->
+          <article class="wf-row" data-category="fashion">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect FLUX.1 Redux Fashion Style Transfer workflow full screen"
+                data-wf-src="assets/img/workflows/flux-redux-style-transfer.jpg"
+                data-wf-title="FLUX.1 Redux Editorial Fashion Variation &amp; Style Transfer"
+                data-wf-caption="flux1-dev-Q4_1 + SigLIP Vision + flux1-redux-dev (0.40 multiply) + Turbo-Alpha LoRA generating fresh editorial fashion poses while keeping garment design consistent.">
+                <span class="wf-badge">COMFYUI · FLUX REDUX · 6 STEPS</span>
+                <img src="assets/img/workflows/flux-redux-style-transfer.jpg"
+                  alt="FLUX.1 Redux fashion editorial style transfer ComfyUI workflow" loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Fashion Lookbook Consistency · Vision-Guided Diffusion</span>
+              <h3>FLUX.1 Redux Editorial Fashion Style Transfer</h3>
+              <p>
+                Built to scale apparel lookbook shoots from a single reference garment photo. Encodes the source fashion
+                image through <strong>SigLIP Vision (<code>sigclip_vision_patch14_384</code>)</strong> and injects
+                calibrated style conditioning (<code>flux1-redux-dev</code>, 0.40 multiply strength) into
+                <strong>FLUX.1 Dev (Q4_1 GGUF)</strong> with <strong>Turbo-Alpha LoRA</strong> (6 steps). Synthesizes
+                fresh model identities and poses while preserving kaftan silhouette, neckline embroidery, and print
+                palette.
+              </p>
+              <div class="chip-row">
+                <span class="chip">FLUX.1 Dev Q4_1</span>
+                <span class="chip">FLUX.1 Redux</span>
+                <span class="chip">SigLIP Vision</span>
+                <span class="chip">6-Step Generation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Workflow 10: ControlNet Union Fashion Model Generation -->
+          <article class="wf-row" data-category="fashion">
+            <div class="wf-media-col">
+              <div class="wf-media" tabindex="0" role="button"
+                aria-label="Inspect ControlNet Union Pose-Locked Fashion Model Generation workflow full screen"
+                data-wf-src="assets/img/workflows/model-generation.jpg"
+                data-wf-title="SDXL ControlNet Union + OpenPose Pose-Locked Model Synthesis"
+                data-wf-caption="RealVisXL V5.0 Lightning (4 steps) + OpenPose full body/hand/face skeleton + SDXL ControlNet Union (0.80) for catalog-to-editorial model generation.">
+                <span class="wf-badge">COMFYUI · CONTROLNET UNION · 4 STEPS</span>
+                <img src="assets/img/workflows/model-generation.jpg"
+                  alt="SDXL ControlNet Union and OpenPose fashion model generation workflow" loading="lazy" />
+              </div>
+            </div>
+            <div class="wf-info-col">
+              <span class="wf-kicker">Pose-Locked Model Synthesis · High-Throughput SDXL</span>
+              <h3>ControlNet Union Pose-Locked Fashion Model Generation</h3>
+              <p>
+                Extracts full body, hand, and facial keypoints from reference catalog photography using
+                <strong>OpenPose</strong> and enforces exact stance geometry via <strong>SDXL ControlNet Union</strong>
+                (0.80 strength) driving <strong>RealVisXL V5.0 Lightning</strong> in just <strong>4 Karras SDE
+                  steps</strong>.
+                Rapidly produces base fashion models with consistent walking poses and studio lighting ready for
+                downstream
+                virtual try-on and lookbook compositing.
+              </p>
+              <div class="chip-row">
+                <span class="chip">RealVisXL V5.0 Lightning</span>
+                <span class="chip">SDXL ControlNet Union</span>
+                <span class="chip">OpenPose (Body/Hand/Face)</span>
+                <span class="chip">4-Step Karras</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 4: AI VIDEO PORTFOLIO (8 SHOWCASES)
+         ===================================================== -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 / Generative Video &amp; Commercials</span>
+          <h2 class="section-title">AI Video Portfolio</h2>
+          <p class="section-sub">
+            End-to-end generative video productions spanning fashion ads, commercial product animations,
+            furniture staging, 2D narrative animation, and AI music video direction.
+          </p>
+        </div>
+
+        <div class="video-grid">
+          <!-- 1. AI Commercial — AI Mobile Commercial -->
+          <article class="video-card" tabindex="0" role="button"
+            data-video="../designer/assets/video/AI%20Mobile%20Commercial.mp4"
+            data-poster="../designer/assets/img/portfolio/AI%20Mobile%20Commercial.jpg" data-category="AI Commercial"
+            data-title="AI Mobile Commercial"
+            data-desc="Commercial mobile advertisement built using a Nano Banana + Google Flow production pipeline. Keyframe product visuals were generated and refined with Nano Banana to preserve hardware geometry and lighting consistency, then animated into cinematic commercial shots via Google Flow.">
+            <div class="video-thumb">
+              <img src="../designer/assets/img/portfolio/AI%20Mobile%20Commercial.jpg"
+                alt="AI Mobile Commercial thumbnail" loading="lazy" />
+              <span class="video-tag">AI Commercial</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>AI Mobile Commercial</h3>
+              <p>Produced with <strong>Nano Banana</strong> keyframe generation and <strong>Google Flow</strong> video
+                synthesis for mobile-first product advertising.</p>
+            </div>
+          </article>
+
+          <!-- 2. AI Fashion Video — Fashion-AI -->
+          <article class="video-card" tabindex="0" role="button" data-video="../designer/assets/video/Fashion-AI.mp4"
+            data-poster="../designer/assets/img/portfolio/ai/fashion-ai.png" data-category="AI Fashion Video"
+            data-title="Fashion-AI"
+            data-desc="Commercial fashion lookbook video engineered with a Nano Banana + Grok Video pipeline. High-fidelity apparel frames were styled and locked for garment print and fabric accuracy using Nano Banana, then brought into fluid runway and editorial motion with Grok Video.">
+            <div class="video-thumb">
+              <img src="../designer/assets/img/portfolio/ai/fashion-ai.png" alt="Fashion-AI thumbnail" loading="lazy" />
+              <span class="video-tag">AI Fashion Video</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>Fashion-AI</h3>
+              <p>Fashion lookbook reel built with <strong>Nano Banana</strong> apparel keyframing and <strong>Grok
+                  Video</strong> motion generation.</p>
+            </div>
+          </article>
+
+          <!-- 3. AI Product Video — Product-AI -->
+          <article class="video-card" tabindex="0" role="button" data-video="../designer/assets/video/Product-AI.mp4"
+            data-poster="../designer/assets/img/portfolio/ai/product-ai.png" data-category="AI Product Video"
+            data-title="Product-AI"
+            data-desc="Commercial FMCG product video built via an SDXL + Wan 2.2 pipeline. Isolated studio product photography was staged, relit, and label-preserved in a custom SDXL ComfyUI workflow, then converted into dynamic commercial video motion using Wan 2.2.">
+            <div class="video-thumb">
+              <img src="../designer/assets/img/portfolio/ai/product-ai.png" alt="Product-AI thumbnail" loading="lazy" />
+              <span class="video-tag">AI Product Video</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>Product-AI</h3>
+              <p>Commercial product pipeline combining <strong>SDXL</strong> studio staging with <strong>Wan 2.2</strong>
+                image-to-video animation.</p>
+            </div>
+          </article>
+
+          <!-- 4. AI Furniture Video — Furniture-AI -->
+          <article class="video-card" tabindex="0" role="button" data-video="../designer/assets/video/Furniture-AI.mp4"
+            data-poster="../designer/assets/img/portfolio/ai/furniture-ai.png" data-category="AI Furniture Video"
+            data-title="Furniture-AI"
+            data-desc="Generative furniture showcase built using a FLUX Fill + Wan 2.2 pipeline. Isolated catalog furniture pieces were inpainted into photorealistic architectural interiors with FLUX Fill to retain exact upholstery and geometry, then animated into smooth interior walkthroughs using Wan 2.2.">
+            <div class="video-thumb">
+              <img src="../designer/assets/img/portfolio/ai/furniture-ai.png" alt="Furniture-AI thumbnail"
+                loading="lazy" />
+              <span class="video-tag">AI Furniture Video</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>Furniture-AI</h3>
+              <p>Interior staging and walkthrough pipeline powered by <strong>FLUX Fill</strong> inpainting and
+                <strong>Wan 2.2</strong> video generation.</p>
+            </div>
+          </article>
+
+          <!-- 5. AI 2D Animation — Feminor AI Video -->
+          <article class="video-card" tabindex="0" role="button" data-video="assets/video/feminor-demo.mp4"
+            data-poster="assets/img/videos/feminor-thumb.jpg" data-category="AI 2D Animation"
+            data-title="Feminor AI Video"
+            data-desc="Stylized 2D character animation produced with a Nano Banana + Grok Video pipeline. Consistent multi-character 2D scenes and storyboards were illustrated via Nano Banana to preserve line-art and character identity, then animated into expressive narrative sequences using Grok Video.">
+            <div class="video-thumb">
+              <img src="assets/img/videos/feminor-thumb.jpg" alt="Feminor AI 2D Animation thumbnail" loading="lazy" />
+              <span class="video-tag">AI 2D Animation</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>Feminor AI Video</h3>
+              <p>Character-consistent 2D animated narrative created with <strong>Nano Banana</strong> scene art and
+                <strong>Grok Video</strong> animation.</p>
+            </div>
+          </article>
+
+          <!-- 6. AI 3D Animation — Hatil Animations -->
+          <article class="video-card" tabindex="0" role="button"
+            data-video="../designer/assets/video/Hatil%20Animations.mp4"
+            data-poster="../designer/assets/img/portfolio/Hatil%20Animations.jpg" data-category="AI 3D Animation"
+            data-title="Hatil Animations"
+            data-desc="Commercial 3D furniture animations produced for Hatil using Blender Cycles rendering and animation. Engineered with physically based wood and upholstery shaders, realistic architectural lighting, and smooth camera choreography to highlight product craftsmanship.">
+            <div class="video-thumb">
+              <img src="../designer/assets/img/portfolio/Hatil%20Animations.jpg" alt="Hatil Animations thumbnail"
+                loading="lazy" />
+              <span class="video-tag">AI 3D Animation</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>Hatil Animations</h3>
+              <p>Photorealistic furniture product cinematics built with <strong>Blender Cycles</strong> rendering and
+                3D camera animation.</p>
+            </div>
+          </article>
+
+          <!-- 7. AI Music Video — Jhoom AI Music Video -->
+          <article class="video-card" tabindex="0" role="button" data-video="assets/video/jhoom-demo.mp4"
+            data-poster="assets/img/videos/jhoom-thumb.jpg" data-category="AI Music Video"
+            data-title="Jhoom AI Music Video"
+            data-desc="Narrative AI music video set to the Bangla song 'Jhoom', produced with a hybrid Nano Banana + Wan 2.2 + Grok Video pipeline. Consistent character storyboards and atmospheric keyframes were crafted in Nano Banana, animated across scenes using Wan 2.2 and Grok Video, and finished with rhythm-matched editing and color grading.">
+            <div class="video-thumb">
+              <img src="assets/img/videos/jhoom-thumb.jpg" alt="Jhoom AI Music Video thumbnail" loading="lazy" />
+              <span class="video-tag">AI Music Video</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>Jhoom AI Music Video</h3>
+              <p>Narrative music video combining <strong>Nano Banana</strong> keyframes with a hybrid <strong>Wan
+                  2.2</strong> + <strong>Grok Video</strong> motion pipeline.</p>
+            </div>
+          </article>
+
+          <!-- 8. AI Fashion Ad — TimelessTryon -->
+          <article class="video-card" tabindex="0" role="button" data-video="../designer/assets/video/TimelessTryon.mp4"
+            data-poster="../designer/assets/img/portfolio/TimelessTryon.jpg" data-category="AI Fashion Ad"
+            data-title="TimelessTryon"
+            data-desc="Commercial virtual try-on fashion advertisement built with a GPT Image + Google Flow pipeline. High-detail outfit try-on compositions and styling variations were generated with GPT Image, then transformed into smooth fashion ad sequences and garment transitions via Google Flow.">
+            <div class="video-thumb">
+              <img src="../designer/assets/img/portfolio/TimelessTryon.jpg" alt="TimelessTryon AI Fashion Ad thumbnail"
+                loading="lazy" />
+              <span class="video-tag">AI Fashion Ad</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-meta">
+              <h3>TimelessTryon</h3>
+              <p>Virtual try-on fashion ad crafted using <strong>GPT Image</strong> outfit synthesis and <strong>Google
+                  Flow</strong> video generation.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 5: AI APP DEVELOPMENT (4 FULL-STACK / DESKTOP APPS)
+         ===================================================== -->
+    <section class="section section-alt" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 / Applied Software &amp; Product Engineering</span>
+          <h2 class="section-title">AI App Development</h2>
+          <p class="section-sub">
+            Production web applications, browser extensions, and portable Python/PyTorch desktop tools integrating
+            open-source diffusion models, ComfyUI APIs, and multimodal LLMs.
+          </p>
+        </div>
+
+        <div class="app-grid">
+          <!-- App 1: FitnTry AI -->
+          <article class="app-card">
+            <div class="app-media is-video" tabindex="0" role="button" data-video="assets/video/fitntry-demo.mp4"
+              data-poster="assets/img/apps/fitntry.webp" data-category="AI SaaS &amp; Browser Extension"
+              data-title="FitnTry AI — Virtual Try-On E-Commerce Platform"
+              data-desc="Omnichannel virtual try-on (VTON) platform and e-commerce browser extension engineered for apparel brands. Shoppers upload a single portrait and preview catalog garments across body sizes while preserving exact fabric prints, silhouettes (South Asian kurtis/sarees and Western wear), and ambient lighting. Powered by instruction-tuned FLUX.2 Klein 4B dual-reference pipelines, custom Python/ComfyUI GPU API middleware (prototyped on Kaggle Dual T4 GPUs), and 24/7 cloud API fallback.">
+              <img src="assets/img/apps/fitntry.webp" alt="FitnTry AI Virtual Dressing Room interface" loading="lazy" />
+              <span class="app-badge">LIVE DEMO VIDEO</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="app-body">
+              <span class="app-kicker">E-Commerce VTON · SaaS &amp; Extension</span>
+              <h3>FitnTry AI</h3>
+              <p>
+                Omnichannel virtual try-on web platform and e-commerce browser extension allowing shoppers to upload
+                their photo and try garments from a brand's live catalog across any body size while retaining exact
+                fabric prints and seams. Architected around instruction-tuned <strong>FLUX.2 Klein 4B</strong>
+                dual-reference
+                pipelines, custom Python/ComfyUI GPU middleware on Kaggle Dual T4s, and a Node.js frontend demo with
+                24/7 cloud API uptime.
+              </p>
+              <div class="chip-row">
+                <span class="chip">FLUX.2 Klein 4B</span>
+                <span class="chip">ComfyUI GPU API</span>
+                <span class="chip">E-Commerce Extension</span>
+                <span class="chip">Node.js / Python</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- App 2: FluxGen AI -->
+          <article class="app-card">
+            <div class="app-media is-video" tabindex="0" role="button" data-video="assets/video/fluxgen-demo.mp4"
+              data-poster="assets/img/apps/fluxgen.webp" data-category="Portable Python/PyTorch Studio"
+              data-title="FluxGen AI — Generative Image Studio &amp; Local Face Engine"
+              data-desc="Portable Windows Python/PyTorch desktop application integrating Cloudflare Worker FLUX.2 Klein 4B and ModelScope Z-Image generation with Google Gemini automated prompt engineering, an infinite Auto Remix creative loop, a visual thumbnail Prompt Builder, and local InsightFace (inswapper_128) multi-face swapping plus GFPGAN face restoration.">
+              <img src="assets/img/apps/fluxgen.webp" alt="FluxGen AI desktop generative image and face swap studio"
+                loading="lazy" />
+              <span class="app-badge">LIVE DEMO VIDEO</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="app-body">
+              <span class="app-kicker">Python Desktop App · Hybrid Cloud + Local PyTorch</span>
+              <h3>FluxGen AI</h3>
+              <p>
+                A portable Python desktop generative studio pairing fast cloud inference (<strong>Cloudflare Worker
+                  FLUX.2 Klein 4B</strong> &amp; <strong>ModelScope Z-Image</strong>) with local PyTorch
+                post-processing.
+                Features a visual thumbnail-driven Prompt Builder, <strong>Gemini</strong> automated prompt expansion
+                with an infinite <strong>Auto Remix</strong> loop, plus local <strong>InsightFace
+                  (<code>inswapper_128</code>)</strong>
+                dual-face swapping and <strong>GFPGAN</strong> facial restoration.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Python &amp; PyTorch</span>
+                <span class="chip">Cloudflare Workers AI</span>
+                <span class="chip">InsightFace</span>
+                <span class="chip">GFPGAN</span>
+                <span class="chip">Gemini Prompt Engine</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- App 3: Prompt Gallery Studio -->
+          <article class="app-card">
+            <div class="app-media wf-media" tabindex="0" role="button"
+              aria-label="Inspect Prompt Gallery Studio full screen" data-wf-src="assets/img/apps/prompt-gallery-1.jpg"
+              data-wf-title="Prompt Gallery Studio — OCR &amp; AI Vision Reverse-Engineering Workspace"
+              data-wf-caption="Paste or drag reference screenshots to extract prompt text (OCR) or reverse-engineer via AI Vision, apply style modifiers, and preview live with FLUX Klein 4B.">
+              <img src="assets/img/apps/prompt-gallery-1.jpg" alt="Prompt Gallery Studio workspace screenshot"
+                loading="lazy" />
+              <span class="app-badge">INTERACTIVE GALLERY</span>
+            </div>
+            <div class="app-subtabs">
+              <button type="button" class="wf-subtab active" data-src="assets/img/apps/prompt-gallery-1.jpg"
+                data-title="Prompt Gallery Studio — OCR &amp; AI Vision Reverse-Engineering Workspace"
+                data-caption="Paste or drag reference screenshots to extract prompt text (OCR) or reverse-engineer via AI Vision, apply style modifiers, and preview live with FLUX Klein 4B.">
+                Studio Workspace
+              </button>
+              <button type="button" class="wf-subtab" data-src="assets/img/apps/prompt-gallery-2.jpg"
+                data-title="Prompt Gallery Studio — Curated Searchable Prompt Library"
+                data-caption="Paginated visual library storing reusable prompts paired with generated FLUX Klein artwork, keyword filtering, and one-click copy.">
+                Saved Gallery (37+)
+              </button>
+            </div>
+            <div class="app-body">
+              <span class="app-kicker">Prompt Engineering Web App · Vision + Generation</span>
+              <h3>Prompt Gallery Studio</h3>
+              <p>
+                A dedicated web studio engineered to capture, reverse-engineer, and organize reusable generative
+                prompts.
+                Users paste or drag any reference image to either <strong>Extract Prompt Text (OCR)</strong> or
+                <strong>Reverse-Engineer via AI Vision</strong>, apply curated style modifiers (35mm Film, Editorial,
+                Chiaroscuro), test outputs live in-memory via <strong>FLUX Klein 4B</strong>, and archive proven prompts
+                in a searchable visual gallery.
+              </p>
+              <div class="chip-row">
+                <span class="chip">FLUX Klein 4B</span>
+                <span class="chip">AI Vision Reverse-Eng</span>
+                <span class="chip">OCR Extraction</span>
+                <span class="chip">Visual Prompt Library</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- App 4: Booklens AI -->
+          <article class="app-card">
+            <div class="app-media is-video" tabindex="0" role="button" data-video="../aidev/assets/video/BooklensAI.mp4"
+              data-poster="../aidev/assets/img/portfolio/ai/BooklensAI.jpg"
+              data-category="Multi-Step Generative Automation Suite"
+              data-title="Booklens AI — Automated YouTube Production Pipeline"
+              data-desc="End-to-end generative automation suite that cuts long-form educational video production overhead by ~80%. From a single topic input, orchestrates LLM and diffusion model APIs with structured system prompting and character-reference management to produce YouTube scripts, SEO titles/tags, voiceover scripts, scene-by-scene storyboards, consistent scene imagery, and image-to-video motion prompts.">
+              <img src="../aidev/assets/img/portfolio/ai/BooklensAI.jpg"
+                alt="Booklens AI automated video production app" loading="lazy" />
+              <span class="app-badge">LIVE DEMO VIDEO</span>
+              <span class="play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+            </div>
+            <div class="app-body">
+              <span class="app-kicker">Multi-Agent Content Suite · LLM + Diffusion API</span>
+              <h3>Booklens AI</h3>
+              <p>
+                An all-in-one automation application built to cut long-form YouTube production overhead by ~80%.
+                Accepting a single topic name, it orchestrates LLM and diffusion APIs with engineered system prompts and
+                reference-locking to output full scripts, SEO tags, thumbnails, voiceover scripts, character-consistent
+                scene-by-scene storyboards, and ready-to-run image-to-video motion prompts.
+              </p>
+              <div class="chip-row">
+                <span class="chip">LLM Orchestration</span>
+                <span class="chip">Diffusion API</span>
+                <span class="chip">Character Consistency</span>
+                <span class="chip">Storyboard Pipeline</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 6: COMPACT HIRE / CONTACT FOOTER
+         ===================================================== -->
+    <footer class="footer" id="contact">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="section-kicker">05 / Connect</span>
+          <h2>Ready to engineer production GenAI systems?</h2>
+          <p>
+            Available for Generative AI Engineer &amp; ComfyUI Pipeline Architect based works or projects.
+            Reach out directly or download my resume below.
+          </p>
+        </div>
+        <div class="footer-actions">
+          <a href="mailto:eye.debashis@gmail.com" class="btn btn-lime">eye.debashis@gmail.com</a>
+          <a href="assets/docs/Debashis-Sarker-CV-Generative-AI-Engineer.pdf" download="Debashis-Sarker-CV-Generative-AI-Engineer.pdf"
+            class="btn btn-ghost">Download Resume</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Debashis Sarker · Dhaka, Bangladesh</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================
+       FULL-SCREEN WORKFLOW ZOOM & PAN LIGHTBOX
+       ===================================================== -->
+  <div class="lightbox" id="workflowLightbox" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Full-screen workflow inspector">
+    <div class="lightbox-hud">
+      <div class="lightbox-meta">
+        <span class="lightbox-mode-pill" id="lbModePill">SCROLL OR PINCH TO ZOOM · DRAG TO PAN · CLICK OUTSIDE OR ESC TO
+          CLOSE</span>
+        <h3 id="lbTitle"></h3>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lbPrev" aria-label="Previous workflow"
+          title="Previous (Left Arrow)">←</button>
+        <button type="button" class="lb-btn" id="lbNext" aria-label="Next workflow"
+          title="Next (Right Arrow)">→</button>
+        <button type="button" class="lb-btn" id="lbZoomOut" aria-label="Zoom out" title="Zoom Out">−</button>
+        <span class="lb-zoom-readout" id="lbZoomVal">100%</span>
+        <button type="button" class="lb-btn" id="lbZoomIn" aria-label="Zoom in" title="Zoom In">+</button>
+        <button type="button" class="lb-btn" id="lbZoomReset" aria-label="Reset zoom" title="Fit to screen">Fit</button>
+        <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Close full-screen preview"
+          title="Close (Esc)">✕</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lbStage">
+      <img id="lbImage" src="" alt="" draggable="false" />
+    </div>
+    <div class="lightbox-caption" id="lbCaption"></div>
+  </div>
+
+  <!-- =====================================================
+       THEATER VIDEO MODAL
+       ===================================================== -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Video showcase player">
+    <div class="video-modal-backdrop" id="videoModalBackdrop"></div>
+    <div class="video-modal-box">
+      <div class="video-modal-header">
+        <div>
+          <span class="video-modal-cat" id="vmCategory"></span>
+          <h3 id="vmTitle"></h3>
+        </div>
+        <button type="button" class="lb-btn lb-close" id="vmClose" aria-label="Close video player">✕</button>
+      </div>
+      <div class="video-modal-player">
+        <video id="vmPlayer" controls playsinline preload="metadata"></video>
+      </div>
+      <p class="video-modal-desc" id="vmDesc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
